@@ -16,7 +16,7 @@ HarnessX organizes agent behavior into **9 orthogonal behavioral dimensions**, m
 | ![2](https://img.shields.io/badge/2-CONTEXT-3b82f6?style=flat-square) | **Context Assembly** | System prompt strategy + history truncation + user message wrapping — `processors/context/` |
 | ![3](https://img.shields.io/badge/3-MEMORY-a855f7?style=flat-square) | **Memory Management** | Extract → Store → Retrieve with 5 pluggable strategies incl. Light-Memory — `processors/memory/` |
 | ![4](https://img.shields.io/badge/4-TOOLS-22c55e?style=flat-square) | **Tool Ecosystem** | Built-in tools + MCP protocol + Skills + filtering — `processors/tools/` + `tools/` |
-| ![5](https://img.shields.io/badge/5-SANDBOX-f59e0b?style=flat-square) | **Execution Environment** | Sandbox isolation: Local / Docker / E2B cloud — `sandbox/` |
+| ![5](https://img.shields.io/badge/5-SANDBOX-f59e0b?style=flat-square) | **Execution Environment** | Sandbox isolation: Local / Docker / E2B / boxd cloud — `sandbox/` |
 | ![6](https://img.shields.io/badge/6-EVALUATE-ef4444?style=flat-square) | **Evaluation & Reward** | LLM Judge / SelfVerify / PRM / Benchmark evaluators — `processors/evaluation/` |
 | ![7](https://img.shields.io/badge/7-CONTROL-06b6d4?style=flat-square) | **Control & Safety** | 13 processors: loop detection, cost guard, compaction, sycophancy check — `processors/control/` |
 | ![8](https://img.shields.io/badge/8-OBSERVE-8b5cf6?style=flat-square) | **Observability** | HarnessJournal (JSONL) + OpenTelemetry + checkpoints + session recovery — `processors/observability/` |

@@ -52,6 +52,7 @@ dependencies = [
     # Sandbox backends
     "docker>=7.0",
     "e2b>=0.17",
+    "boxd>=0.3.7",
     # Document / office skills
     "python-pptx>=0.6.21",
     "python-docx>=1.0.0",

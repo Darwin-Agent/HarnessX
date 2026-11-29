@@ -146,7 +146,7 @@ class SandboxProvider(abc.ABC):
     """Manages Sandbox lifecycle.
 
     Implementations: LocalSandboxProvider (default), HarborSandboxProvider,
-    AgentInfraSandboxProvider, E2BSandboxProvider, …
+    AgentInfraSandboxProvider, E2BSandboxProvider, BoxdSandboxProvider, …
 
     Swap providers in HarnessConfig.sandbox_provider to change where all
     tool execution happens without modifying any tool or processor code.

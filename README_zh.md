@@ -231,7 +231,7 @@ HarnessX/
 │   │   └── dimensions/
 │   │       └── light_memory/  # 🧠 Light-Memory（自研）
 │   ├── tools/                 # ⚒️ 工具注册表、内置工具
-│   ├── sandbox/               # 📦 本地、Docker、E2B
+│   ├── sandbox/               # 📦 本地、Docker、E2B、boxd
 │   ├── tracing/               # 📡 日志、OTel、空追踪器
 │   ├── rl/                    # 🧬 RLConfigSpec、TaskBuilder
 │   ├── bundles/               # 📦 预组合能力 Bundle
