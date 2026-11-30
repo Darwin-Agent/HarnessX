@@ -6,6 +6,7 @@ Default (always available):
 Optional backends (install the matching extra first):
     DockerSandboxProvider — pip install harnessx
     E2BSandboxProvider    — pip install harnessx
+    BoxdSandboxProvider   — pip install harnessx
 """
 
 from .base import Mount, Sandbox, SandboxProvider, _sandbox_ctx, get_current_sandbox
@@ -22,6 +23,7 @@ __all__ = [
     # Optional — imported lazily to avoid hard dependency
     "DockerSandboxProvider",
     "E2BSandboxProvider",
+    "BoxdSandboxProvider",
 ]
 
 
@@ -34,4 +36,8 @@ def __getattr__(name: str):
         from .e2b import E2BSandboxProvider
 
         return E2BSandboxProvider
+    if name == "BoxdSandboxProvider":
+        from .boxd import BoxdSandboxProvider
+
+        return BoxdSandboxProvider
     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")

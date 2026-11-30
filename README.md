@@ -232,7 +232,7 @@ HarnessX/
 │   │   └── dimensions/
 │   │       └── light_memory/  # 🧠 Light-Memory (self-developed)
 │   ├── tools/                 # ⚒️ Tool registry, builtins
-│   ├── sandbox/               # 📦 Local, Docker, E2B
+│   ├── sandbox/               # 📦 Local, Docker, E2B, boxd
 │   ├── tracing/               # 📡 Journal, OTel, null tracer
 │   ├── rl/                    # 🧬 RLConfigSpec, TaskBuilder
 │   ├── bundles/               # 📦 Pre-composed capability bundles

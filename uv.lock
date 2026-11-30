@@ -206,6 +206,22 @@ wheels = [
 ]
 
 [[package]]
+name = "boxd"
+version = "0.3.7"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "grpcio" },
+    { name = "httpx" },
+    { name = "protobuf" },
+    { name = "pydantic" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/10/f0/c9e6130db1995f81a16b9d0e8e8ee00e92346b9a1e4f8c1b98ca106386bf/boxd-0.3.7.tar.gz", hash = "sha256:f2dacbcb04d0d66562cfeef34b416165afe8932a06c1e633f8fb0dbab2409272", size = 375388, upload-time = "2026-11-27T15:43:35.924Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f1/38/e62bb07dfa2e2661016364b399c1ce483edf0c13dba8bda3f393b78f26e5/boxd-0.3.7-py3-none-any.whl", hash = "sha256:1d973dd8be024d3d7b8155c2ff3d39e02f41e3de37138ea7bbfbf55f2a387b0c", size = 236858, upload-time = "2026-11-27T15:43:34.636Z" },
+]
+
+[[package]]
 name = "bracex"
 version = "2.6"
 source = { registry = "https://pypi.org/simple" }
@@ -869,6 +885,7 @@ source = { editable = "." }
 dependencies = [
     { name = "aiofiles" },
     { name = "anthropic" },
+    { name = "boxd" },
     { name = "docker" },
     { name = "e2b" },
     { name = "fastapi" },
@@ -914,6 +931,7 @@ requires-dist = [
     { name = "aiofiles", specifier = ">=23.0" },
     { name = "anthropic", specifier = ">=0.40" },
     { name = "anyio", marker = "extra == 'dev'", specifier = ">=4.0" },
+    { name = "boxd", specifier = ">=0.3.7" },
     { name = "cachetools", marker = "extra == 'dev'", specifier = ">=5.3" },
     { name = "docker", specifier = ">=7.0" },
     { name = "e2b", specifier = ">=0.17" },

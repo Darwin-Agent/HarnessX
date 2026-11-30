@@ -7,7 +7,7 @@
 | Trajectory → SFT + RL export | **Yes** | No | No | No |
 | Meta-optimization (BO + Meta-Harness) | **BO + planned** | No | No | No |
 | Benchmark integration | **4 integrated adapters** | Manual | Manual | Manual |
-| Sandbox isolation | **Local / Docker / E2B** | Limited | Yes | Docker |
+| Sandbox isolation | **Local / Docker / E2B / boxd** | Limited | Yes | Docker |
 | Multi-provider routing | **Role-based ModelConfig** | Manual | No | Limited |
 | Config reproducibility | **Content-addressed YAML** | No | No | No |
 | Session recovery | **Journal + wake()** | No | Partial | No |

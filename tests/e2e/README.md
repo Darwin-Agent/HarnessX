@@ -81,6 +81,14 @@ Tests:
 | `memory_adapters` | InMemoryMemory / SlidingWindowMemory protocol conformance (no LLM) |
 | `api_exports` | All public `harnessx.*` symbols present (no LLM) |
 
+### boxd sandbox (3 tests)
+
+```bash
+BOXD_API_KEY=bxd_... pytest tests/e2e/test_boxd_sandbox.py -v -s
+```
+
+Runs `BoxdSandboxProvider` against real [boxd](https://boxd.sh/?ref=HarnessX) machines: exec, files, timeout, `kill_running` and delete; the warm pool (hibernate and wake); and an agent run whose Write and Bash calls go to the machine (needs a model key too). Skipped without `BOXD_API_KEY`. Every machine is deleted by the provider before the test ends. Optional: `BOXD_ORG`, `BOXD_REGION` (default `nyc`), `HXE2E_BOXD_NAME_PREFIX` (default `hx-e2e`).
+
 ### All e2e via pytest
 
 ```bash
